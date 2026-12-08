@@ -35,7 +35,7 @@ Main findings:
 
 ![Example captions](results/examples.png)
 
-![Cross-attention example](results/attention_example.png)
+![Cross-attention example](results/attention_2300229745_af7a20c959.png)
 
 More details, training curves and limitations are given in the notebook.
 
