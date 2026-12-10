@@ -50,3 +50,13 @@ folder.
 The same approach can be used in other domains by changing the image encoder and the dataset. Examples are
 report generation from chest X-rays in medical imaging, or short descriptions of warehouse, shelf and shipment
 images in supply chain settings. More ideas are listed at the end of the notebook.
+
+## Acknowledgement
+
+This project extends my M.Tech dissertation. I ran all experiments, checked the outputs at each stage,
+and reviewed the results, figures and attention maps used in the analysis. Generative AI tools were used
+to help write and debug the code, to give feedback on the experimental design (including the
+encoder/decoder ablation), and to draft and edit parts of the written text. Generative AI tools were not
+used to generate or modify any data or results; all numbers come from the runs in this notebook. I have
+reviewed and understood all code, text and results, and I take full responsibility for the content of
+this work.
